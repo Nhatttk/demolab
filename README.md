@@ -17,6 +17,7 @@ and building standout apps, web interfaces, and interactive demos.
 | :--- | :--- |
 | [`deep-research`](skills/deep-research) | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary sources, and synthesize cited reports. |
 | [`gemini-frontend-design`](skills/gemini-frontend-design) | Design and build polished websites and web apps tailored to the brief. Covers opening screen format, layout, color, typography, custom imagery, copy, and motion when creating or redesigning web interfaces. |
+| [`gemini-mobile-design`](skills/gemini-mobile-design) | Design and build polished native-feeling mobile apps for iOS and Android. Covers first screen, navigation, layout, color, typography, touch ergonomics, states, and motion in SwiftUI, UIKit, Jetpack Compose, Flutter, or React Native. Community skill, available in the [Nhatttk/demolab](https://github.com/Nhatttk/demolab) fork: `npx skills add Nhatttk/demolab --skill gemini-mobile-design`. |
 
 ### Performance
 
